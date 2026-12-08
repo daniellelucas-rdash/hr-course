@@ -1,6 +1,6 @@
 # Course Document Inventory
 
-Last updated: 2026-12-08
+Last updated: 2026-12-08 (after uploads)
 
 Course: **HRMT 441 Strategic Human Resource Management**, Athabasca University (individualized study, Revision 4)
 
@@ -10,12 +10,12 @@ Status key: **Received** · **Missing** · **N/A (student confirmed)**
 
 | Document | Status | File / notes |
 |---|---|---|
-| Syllabus / course outline (learning outcomes, topics by week) | Received (public page) | `public-syllabus-hrmt441.md`. Still want the in-course Brightspace version |
+| Syllabus / course outline (learning outcomes, topics by week) | **Received** | `Course_outline.docx` / `course-outline.md` (Brightspace) + `public-syllabus-hrmt441.md`. Includes the lesson → chapter map |
 | Course schedule with all due dates and exam dates | Missing | Self-paced, so the deadlines come from the student's contract start/end dates |
-| Assessment descriptions with weights | Partial | Weights from the public page. Full assignment instructions (in Brightspace) still missing |
-| Rubrics / marking guides for each assessment | Missing | |
+| Assessment descriptions with weights | **Partial** | Weights and one-paragraph summaries in `course-outline.md`. Cases in `cases/` (A1 Supermarkets 2, Classic Siding 2 & 3), assignment unconfirmed. **Full A1–A4 instruction pages still missing** |
+| Rubrics / marking guides for each assessment | **Partial** | A4 received: `rubrics/`. General marking criteria in `course-outline.md` ("Strategies for Success"). **A1, A2, A3 rubrics missing** |
 | AI use / academic integrity policy (course + institution) | Missing | |
-| Required textbook(s) and reading list | Received (public page) | `public-syllabus-hrmt441.md`. Schwind et al., 14th ed. Any extra readings in Brightspace still missing |
+| Required textbook(s) and reading list | **Received** | Schwind et al., 14th ed., ISBN 978-1-26-568861-5. Chapters 1, 3–13 (chapter 2 not assigned). Lesson 12 uses a separate learning resource, still missing |
 
 ## Strongly recommended
 

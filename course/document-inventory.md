@@ -15,7 +15,7 @@ Status key: **Received** · **Missing** · **N/A (student confirmed)**
 | Assessment descriptions with weights | **Partial** | Weights and one-paragraph summaries in `course-outline.md`. Cases in `cases/` (A1 Supermarkets 2, Classic Siding 2 & 3), assignment unconfirmed. **Full A1–A4 instruction pages still missing** |
 | Rubrics / marking guides for each assessment | **Partial** | A4 received: `rubrics/`. General marking criteria in `course-outline.md` ("Strategies for Success"). **A1, A2, A3 rubrics missing** |
 | AI use / academic integrity policy (course + institution) | Missing | |
-| Required textbook(s) and reading list | **Received** | Schwind et al., 14th ed., ISBN 978-1-26-568861-5. Chapters 1, 3–13 (chapter 2 not assigned). Lesson 12 uses a separate learning resource, still missing |
+| Required textbook(s) and reading list | **Received** | Schwind et al., 14th ed., ISBN 978-1-26-568861-5. Chapters 1, 3–13 (chapter 2 not assigned). Lesson 12 reading: Patterson, D. (2023). Chapter 11: Global human resources. In *Human resources management* (3rd ed.). Open Library. CC BY-NC-SA 4.0. https://ecampusontario.pressbooks.pub/humanresourcesmgmt/part/chapter-11-global-human-resources/ (the site blocks automated fetching, so the section list will be added when the Lesson 12 guide is built) |
 
 ## Strongly recommended
 

@@ -1,27 +1,33 @@
 # AI use / academic integrity policy — HRMT 441
 
-Status: **official wording provided by the student on 2026-12-08.**
+Source: `assignments/assignment-information.md` (Brightspace "Assignment Information" page, received 2026-12-08). This applies to **all four assignments**.
 
 ## Official wording
-> If AI is used at all during your process, you must reference the tool(s) used appropriately and include a supplemental reflective paragraph at the end of your assignment explaining your use of AI.
+> In these assignments, we acknowledge that AI is a tool that can assist with brainstorming, formatting, grammar, and editing.
+>
+> However, **using AI to create** the content for assignments **is strictly prohibited**.
+>
+> If AI is used *at all* during your process, you **must reference** the tool(s) used appropriately and include a supplemental **reflective paragraph** at the end of your assignment explaining your use of AI.
 
-## What the wording means
-- **"At all during your process"** is broad. Studying with Claude for the content an assignment draws on (concept quizzes, explanations, rubric feedback) almost certainly counts. **Assume every assignment needs the reference and the paragraph.**
-- **"Reflective"** means the paragraph should explain *how* AI was used and reflect on it (e.g. what it helped with, what you checked or changed, what you learned), not just list tools.
-- **"Supplemental"** suggests it sits outside the main body of the assignment.
-- The wording doesn't ban any particular use. This repo's ground rules still mean Claude won't produce submitted text.
+Also: you are bound by AU's Academic Integrity page and Student Code of Conduct, and assignments may be checked with plagiarism-detection software.
+
+## Permitted vs prohibited (course)
+| Permitted (with disclosure) | Prohibited |
+|---|---|
+| Brainstorming | Using AI to **create the content** of assignments |
+| Formatting | |
+| Grammar | |
+| Editing | |
 
 ## How this repo applies it
-- The course policy is **more permissive** than this repo's ground rules (`CLAUDE.md`), so **the repo rules still apply**. Claude tutors, plans, quizzes and gives rubric-based feedback on text the student wrote. It does **not** write, rewrite or paraphrase anything that will be submitted.
-- Because the student studies with Claude, each assignment probably needs:
-  1. an **AI-use paragraph** at the end, written by the student, describing what Claude was used for (e.g. concept explanations, retrieval quizzes, feedback against the rubric), and
-  2. an **APA reference** for the AI tool, in whatever form the course expects.
-- Claude won't draft the AI-use paragraph, because it is submitted text. Claude can check it against the policy wording.
-- Suggestion: keep a short log of how AI was used for each assignment as you go, so the paragraph is easy and accurate to write.
+This repo's ground rules (`CLAUDE.md`) are **stricter** than the course in one respect, so they win there:
+- **Claude does not edit, rewrite or paraphrase submitted text**, even though the course allows AI editing and grammar help. Claude can *point to* problems against the rubric (e.g. "this paragraph mixes opinion and evidence" or "check APA for this source type"), and the student fixes them.
+- **Brainstorming is done as questioning, not suggesting.** "Brainstorming" and "creating content" overlap. For example, suggesting which organization to analyse, which incentive plan to recommend, or which three A4 topics to pick could amount to creating content. Claude asks questions that help the student generate and test their own options. Claude can explain course concepts in general terms (e.g. how gainsharing works) through tutoring, not answer the assignment.
+- **Claude doesn't write the reflective AI paragraph.** The student writes it, and Claude can check it against this wording.
+- **Studying with Claude counts as "at all during your process."** Assume every assignment needs the AI reference and the reflective paragraph.
+- **Keep an AI-use log** for each assignment as you go (date, what you asked, what you did with it), so the reflective paragraph is accurate.
 
-## Open questions to clarify with the tutor
-1. ~~Where is the official wording?~~ Resolved: wording received.
-2. ~~Which uses are allowed?~~ The wording restricts nothing, as long as AI use is disclosed. (Repo rules are stricter anyway.)
-3. **What reference format?** APA 7 reference for the tool, in-text citations wherever AI-influenced content appears, or only the end paragraph?
-4. Does the paragraph count toward A4's **5-page limit** on supplemental materials?
-5. Does using AI for **slide visuals or design** in A4 need disclosing too?
+## Open questions (optional, for your Academic Expert)
+1. What reference format for the AI tool? (Probably APA 7 software/AI reference.)
+2. Does the reflective paragraph count toward the word/page limits (A1/A2 750–1000 words, A3 5 pages, A4 handout 5 pages)?
+3. Where is the line between "brainstorming" and "creating content", e.g. is AI-suggested topic selection allowed?

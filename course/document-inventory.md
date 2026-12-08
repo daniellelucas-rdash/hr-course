@@ -12,10 +12,12 @@ Status key: **Received** · **Missing** · **N/A (student confirmed)**
 |---|---|---|
 | Syllabus / course outline (learning outcomes, topics by week) | **Received** | `Course_outline.docx` / `course-outline.md` (Brightspace) + `public-syllabus-hrmt441.md`. Includes the lesson → chapter map |
 | Course schedule with all due dates and exam dates | Missing | Self-paced, so the deadlines come from the student's contract start/end dates |
-| Assessment descriptions with weights | **Partial** | Weights and one-paragraph summaries in `course-outline.md`. Cases in `cases/` (A1 Supermarkets 2, Classic Siding 2 & 3), assignment unconfirmed. **Full A1–A4 instruction pages still missing** |
-| Rubrics / marking guides for each assessment | **Partial** | A4 received: `rubrics/`. General marking criteria in `course-outline.md` ("Strategies for Success"). **A1, A2, A3 rubrics missing** |
+| Assessment descriptions with weights | **Partial** | `assignments/`: A1, A2, A4 instructions received. **A3 (research paper) instructions missing.** The case for each assignment is now confirmed: A1 Part B = choose A1 Supermarkets 2 *or* Classic Siding 3; A2 = Classic Siding 2 |
+| Rubrics / marking guides for each assessment | **Partial** | A4 rubric in `rubrics/`. A1 (Part A /10, Part B /30) and A2 (Part A /15, Part B /10) give mark splits but no rubric. **A1–A3 rubrics missing** (say if none exist). General criteria in `course-outline.md` |
 | AI use / academic integrity policy (course + institution) | **Received** | `ai-integrity-policy.md`, official wording. Any AI use must be referenced, plus a reflective paragraph at the end of each assignment. Minor format questions are still open |
 | Required textbook(s) and reading list | **Received** | Schwind et al., 14th ed., ISBN 978-1-26-568861-5. Chapters 1, 3–13 (chapter 2 not assigned). Lesson 12 reading: Patterson, D. (2023). Chapter 11: Global human resources. In *Human resources management* (3rd ed.). Open Library. CC BY-NC-SA 4.0. https://ecampusontario.pressbooks.pub/humanresourcesmgmt/part/chapter-11-global-human-resources/ (the site blocks automated fetching, so the section list will be added when the Lesson 12 guide is built) |
+
+| **Assignment Information page** (Brightspace) | **Missing** | Every assignment links to it for "responsible use of AI tools" and general requirements. May also explain the footnote (*) on A4's PowerPoint requirement |
 
 ## Strongly recommended
 
